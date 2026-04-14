@@ -1,6 +1,6 @@
 # 👨‍💻 Matheus Terra Farias
 
-🎓 Estudante de tecnologia  
+🎓 Cursando Desenvolvimento de Software Multiplataforma (DSM) na FATEC  
 💼 Focado em desenvolvimento de software e análise de dados  
 💡 Conhecimentos em Python, HTML e lógica de programação  
 📍 São Paulo - Brasil  
